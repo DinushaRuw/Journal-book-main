@@ -1,29 +1,19 @@
-# 📖 MindPages · Personal Journal
+# 📖 MindPages – Personal Journal
 
-A clean, private journal app that saves everything in your browser. Write, edit, delete, and search your entries — all data stays locally on your device.
+A simple and responsive personal journal web application built using HTML, CSS, and JavaScript.
 
 ## ✨ Features
-- ✍️ Write & save journal entries
-- 🔄 Edit & delete entries
-- 🔍 Search through your entries
-- 📊 Stats dashboard (total entries, words, today's entries)
-- 📥 Export all entries as text file
-- 💾 All data stored locally in your browser
-- 📱 Fully responsive
 
-## 🚀 Quick Start
-1. Download `index.html`
-2. Open it in your browser
-3. Start writing!
+- Create journal entries
+- Edit and delete entries
+- Search journal entries
+- Export entries as a text file
+- Data saved using Local Storage
+- Responsive design
 
-## 🛠️ Tech
-- HTML + CSS + JavaScript (single file)
-- localStorage for data persistence
-- No backend required
+## 🛠️ Technologies Used
 
-## 📄 License
-MIT
+- HTML5
+- CSS3
+- JavaScript
 
----
-
-**Made with ❤️ for journaling**
